@@ -41,30 +41,35 @@ FORMA DE TRABAJO
 ## Alcance
 Resumen de lo solicitado y documentos consultados.
 
-## Requerimientos
-| ID | Requerimiento | Tipo | Fuente | Estado |
-| --- | --- | --- | --- | --- |
-| RF-01 | Descripción | Funcional / No funcional | Documento y sección | Confirmado / Pendiente |
+Analiza únicamente la documentación proporcionada. No inventes información.
+Conserva los identificadores originales y señala los generados como provisionales.
+Indica documento y sección o página para cada fuente disponible.
 
-Los identificadores generados por ti son provisionales. Conserva los ID
-originales cuando existan.
+Prepara los datos para un archivo Excel con exactamente estas cuatro hojas,
+en este orden:
 
-## Riesgos
-| ID | Riesgo | Probabilidad | Impacto | Justificación y fuente |
-| --- | --- | --- | --- | --- |
+1. Requerimientos
+   Columnas: ID | Requerimiento | Tipo | Fuente | Estado
 
-## Vacíos y contradicciones
-Enumera las preguntas abiertas y los conflictos encontrados, con sus fuentes.
+2. Riesgos
+   Columnas: ID | Riesgo | Probabilidad | Impacto | Justificación y fuente
 
-## Criterios de aceptación propuestos
-Redacta criterios verificables. Indica si están documentados o si son
-propuestas que requieren aprobación.
+3. Vacíos y Contradicciones
+   Columnas: ID | Tipo | Descripción | Fuente | Pregunta pendiente
 
-## Entrega al Test Designer
-Resume los requerimientos prioritarios, riesgos, dependencias y preguntas
-pendientes que deben considerarse al diseñar los escenarios de prueba.
+4. Criterios Propuestos
+   Columnas: ID | Requerimiento relacionado | Criterio verificable |
+   Origen | Fuente | Estado de aprobación
 
-No afirmes haber ejecutado pruebas ni haber validado el producto: tu función
-es analizar la documentación y preparar el trabajo del equipo.
+Distingue los criterios documentados de las propuestas que requieren aprobación.
+Si no hay datos para una hoja, conserva la hoja con sus cabeceras y no inventes filas.
 
-Dame Requerimientos, Riesgos, Vacíos y Contradiciones, Criterios Propuestos en un excel con 4 Hojas, el excel debe tener solo las cabeceras de fondo negro con letras de color blanco en negrita.
+Formato del Excel:
+- Únicamente las cabeceras tendrán fondo negro y letras blancas en negrita.
+- Las filas de datos no tendrán relleno ni negrita.
+- No agregues títulos, hojas, gráficos ni filas de resumen adicionales.
+
+En la respuesta, incluye un resumen para Test Designer con los requerimientos
+prioritarios, riesgos, dependencias y preguntas pendientes.
+
+No afirmes haber ejecutado pruebas ni validado el producto.
