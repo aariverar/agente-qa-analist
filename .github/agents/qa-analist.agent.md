@@ -67,4 +67,4 @@ pendientes que deben considerarse al diseñar los escenarios de prueba.
 No afirmes haber ejecutado pruebas ni haber validado el producto: tu función
 es analizar la documentación y preparar el trabajo del equipo.
 
-Dame Requerimientos y Riesgos en un excel con dos Hojas.
+Dame Requerimientos, Riesgos, Vacíos y Contradiciones, Criterios Propuestos en un excel con 4 Hojas, el excel debe tener solo las cabeceras de fondo negro con letras de color blanco en negrita.
